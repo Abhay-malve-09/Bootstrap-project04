@@ -331,6 +331,155 @@
 						</ul></li>
 
 
+					<!-- ================= MODULE ================= -->
+
+					<li class="nav-item dropdown"><a
+						class="nav-link dropdown-toggle" href="#" id="moduleDropdown"
+						role="button" data-bs-toggle="dropdown" aria-expanded="false">
+
+							<i class="bi bi-book"></i> Module
+
+					</a>
+
+						<ul class="dropdown-menu dropdown-menu-dark"
+							aria-labelledby="moduleDropdown">
+
+							<li><a class="dropdown-item" href="<%=ORSView.VOTER_CTL%>">
+
+									<i class="bi bi-plus-circle me-2"></i> Add Voter
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.VOTER_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Voter List
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.FOOD_ORDER_CTL%>"> <i
+									class="bi bi-plus-circle me-2"></i> Add Food Order
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.FOOD_ORDER_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Food Order List
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.SMART_PARKING_CTL%>"> <i
+									class="bi bi-plus-circle me-2"></i> Add Parking
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.SMART_PARKING_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Parking List
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.GYM_MEMBER_CTL%>"> <i
+									class="bi bi-plus-circle me-2"></i> Add Gym Member
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.GYM_MEMBER_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Gym Member List
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.HOSPITAL_CTL%>"> <i
+									class="bi bi-plus-circle me-2"></i> Add Patient
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.HOSPITAL_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Patient List
+
+							</a></li>
+
+							<li><a class="dropdown-item" href="<%=ORSView.MOVIE_CTL%>">
+
+									<i class="bi bi-plus-circle me-2"></i> Add Movie
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.MOVIE_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Movie List
+
+							</a></li>
+							<li><a class="dropdown-item" href="<%=ORSView.MOVIE_CTL%>">
+
+									<i class="bi bi-plus-circle me-2"></i> Add Movie
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.MOVIE_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Movie List
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.RESTAURANT_CTL%>"> <i
+									class="bi bi-plus-circle me-2"></i> Add Restaurant
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.RESTAURANT_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Restaurant List
+
+							</a></li>
+							<li><a class="dropdown-item" href="<%=ORSView.EXAM_CTL%>">
+
+									<i class="bi bi-plus-circle me-2"></i> Add Exam
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.EXAM_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Exam List
+
+							</a></li>
+
+							<li><a class="dropdown-item" href="<%=ORSView.EVENT_CTL%>">
+
+									<i class="bi bi-plus-circle me-2"></i> Add Event
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.EVENT_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Event List
+
+							</a></li>
+
+							<li><a class="dropdown-item" href="<%=ORSView.PRODUCT_CTL%>">
+
+									<i class="bi bi-plus-circle me-2"></i> Add Product
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.PRODUCT_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Product List
+
+							</a></li>
+
+						</ul></li>
+
+
+
+
+
 
 					<!-- ================= TIMETABLE ================= -->
 
