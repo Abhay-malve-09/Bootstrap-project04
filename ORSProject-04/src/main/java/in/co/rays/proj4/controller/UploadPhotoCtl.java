@@ -49,39 +49,39 @@ public class UploadPhotoCtl extends HttpServlet {
 	protected void doGet(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
 
-		long id = DataUtility.getLong(request.getParameter("id"));
+		long id = DataUtility.getLong(request.getParameter("id")); 
 
 		UserModel model = new UserModel();
 		UserBean bean = null;
 
 		try {
-			bean = model.findByPK(id);
+			bean = model.findByPK(id); 
 		} catch (ApplicationException e) {
 			e.printStackTrace();
 		}
 
-		String basePath = PropertyReader.getValue("photoPath");
+		String basePath = PropertyReader.getValue("photoPath"); 
 
 		File photoFile = null;
 
 		// Check whether user has uploaded a photo
 		if (bean != null && DataValidator.isNotNull(bean.getPhoto())) {
 
-			photoFile = new File(basePath, bean.getPhoto());
+			photoFile = new File(basePath, bean.getPhoto()); 
 
 			if (photoFile.exists()) {
 
-				response.setContentType(getServletContext().getMimeType(photoFile.getName()));
+				response.setContentType(getServletContext().getMimeType(photoFile.getName())); 
 
 
-				FileInputStream fis = new FileInputStream(photoFile);
-				OutputStream os = response.getOutputStream();
+				FileInputStream fis = new FileInputStream(photoFile); 
+				OutputStream os = response.getOutputStream();   
 
 				byte[] buffer = new byte[4096];
 				int bytes;
 
-				while ((bytes = fis.read(buffer)) != -1) {
-					os.write(buffer, 0, bytes);
+				while ((bytes = fis.read(buffer)) != -1) { 
+					os.write(buffer, 0, bytes); 
 				}
 
 				fis.close();
@@ -90,8 +90,8 @@ public class UploadPhotoCtl extends HttpServlet {
 			}
 		}
 
-		// If no uploaded photo exists, show the default logo from WAR
-		InputStream is = getServletContext().getResourceAsStream("/img/logo.png");
+		// If no uploaded photo exists, show the default logo from WAR             
+		InputStream is = getServletContext().getResourceAsStream("/img/logo.png"); 	
 
 
 		response.setContentType("image/png");
@@ -120,8 +120,7 @@ public class UploadPhotoCtl extends HttpServlet {
 
 		String view = request.getParameter("view");
 
-		Part part = request.getPart("photo"); // request.getPart("photo") method se photo ko get kiya
-
+		Part part = request.getPart("photo"); 
 		if (part == null || part.getSize() == 0) {
 			ServletUtility.setErrorMessage("Photo is required", request);
 			ServletUtility.forward(getView(), request, response);
@@ -131,10 +130,10 @@ public class UploadPhotoCtl extends HttpServlet {
 		System.out.println("part ==== : " + part.getName());
 
 		// Original file name
-		String fileName = part.getSubmittedFileName(); // getSubmittedFileName() method se photo ka original name get
-														// kiya
+		String fileName = part.getSubmittedFileName(); 
+														
 		// Folder path from system.properties
-		String photoPath  = PropertyReader.getValue("photoPath"); // PropertyReader se image folder ka path get kiya
+		String photoPath  = PropertyReader.getValue("photoPath"); 
 
 		File folder = new File(photoPath);
 
@@ -144,18 +143,17 @@ public class UploadPhotoCtl extends HttpServlet {
 			folder.mkdirs();
 		}
 
-		File destFile = new File(folder, fileName); // File ka object banaya aur usme folder ka path aur image ka name
-													// pass kiya
+		File destFile = new File(folder, fileName); 
 
 		// Save file
-		InputStream input = part.getInputStream(); // InputStream aur FileOutputStream ka object banaya
+		InputStream input = part.getInputStream(); 
 		FileOutputStream output = new FileOutputStream(destFile);
 
 		byte[] buffer = new byte[4096];
 		int bytesRead = input.read(buffer);
 
-		while (bytesRead != -1) { // InputStream ki read() method se file ko read kiya aur
-			output.write(buffer, 0, bytesRead); // FileOutputStream ki write() method se image ko folder me write kiya
+		while (bytesRead != -1) {
+			output.write(buffer, 0, bytesRead); 
 		}
 
 		input.close();
@@ -164,8 +162,8 @@ public class UploadPhotoCtl extends HttpServlet {
 		try {
 
 			// Update photo name in database
-			model.updatePhoto(id, fileName); // Model ki uploadPhoto() method ko call kiya aur image ke name ko table me
-												// update kiya
+			model.updatePhoto(id, fileName); 
+												
 
 			ServletUtility.setSuccessMessage("photo upload successfully", request);
 
