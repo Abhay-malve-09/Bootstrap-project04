@@ -4,6 +4,7 @@ D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\bean\DropdownListBean.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\bean\FacultyBean.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\bean\MarksheetBean.java
+D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\bean\ProductBean.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\bean\RoleBean.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\bean\StudentBean.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\bean\SubjectBean.java
@@ -33,6 +34,9 @@ D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\controller\MarksheetReportCtl.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\controller\MyProfileCtl.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\controller\ORSView.java
+D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\controller\ProductCtl.java
+D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\controller\ProductListCtl.java
+D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\controller\ProductReportCtl.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\controller\RoleCtl.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\controller\RoleListCtl.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\controller\RoleReportCtl.java
@@ -60,6 +64,7 @@ D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\model\CourseModel.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\model\FacultyModel.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\model\MarksheetModel.java
+D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\model\ProductModel.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\model\RoleModel.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\model\StudentModel.java
 D:\daataa\RaysSoftware\Project04-Bootstrap\ORSProject_04-bootstrap\ORSProject-04\src\main\java\in\co\rays\proj4\model\SubjectModel.java

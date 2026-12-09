@@ -303,7 +303,67 @@
 						</ul></li>
 
 
-					
+					<!-- ================= FACULTY ================= -->
+
+					<li class="nav-item dropdown"><a
+						class="nav-link dropdown-toggle" href="#" id="facultyDropdown"
+						role="button" data-bs-toggle="dropdown" aria-expanded="false">
+
+							<i class="bi bi-person-workspace"></i> Faculty
+
+					</a>
+
+						<ul class="dropdown-menu dropdown-menu-dark"
+							aria-labelledby="facultyDropdown">
+
+							<li><a class="dropdown-item" href="<%=ORSView.FACULTY_CTL%>">
+
+									<i class="bi bi-person-plus me-2"></i> Add Faculty
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.FACULTY_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Faculty List
+
+							</a></li>
+
+						</ul></li>
+
+
+					<!-- ================= MODULE ================= -->
+
+					<li class="nav-item dropdown"><a
+						class="nav-link dropdown-toggle" href="#" id="moduleDropdown"
+						role="button" data-bs-toggle="dropdown" aria-expanded="false">
+
+							<i class="bi bi-book"></i> Module
+
+					</a>
+
+						<ul class="dropdown-menu dropdown-menu-dark"
+							aria-labelledby="moduleDropdown">
+
+							
+
+							<li><a class="dropdown-item" href="<%=ORSView.PRODUCT_CTL%>">
+
+									<i class="bi bi-plus-circle me-2"></i> Add Product
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.PRODUCT_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Product List
+
+							</a></li>
+
+						</ul></li>
+
+
+
+
+
 
 					<!-- ================= TIMETABLE ================= -->
 
@@ -495,4 +555,3 @@
 </body>
 
 </html>
-
