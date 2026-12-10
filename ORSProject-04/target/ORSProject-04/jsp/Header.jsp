@@ -357,6 +357,18 @@
 									class="bi bi-list-ul me-2"></i> Product List
 
 							</a></li>
+							
+							<li><a class="dropdown-item" href="<%=ORSView.EVENT_CTL%>">
+
+									<i class="bi bi-plus-circle me-2"></i> Add Event
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.EVENT_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Event List
+
+							</a></li>
 
 						</ul></li>
 
