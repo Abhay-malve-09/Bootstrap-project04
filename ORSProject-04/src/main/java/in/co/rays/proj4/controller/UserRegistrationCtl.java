@@ -15,9 +15,9 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
 /**
- * UserRegistrationCtl handles the registration of new users.
- * It validates registration data, populates the UserBean,
- * registers the user, and forwards the request to the registration view.
+ * UserRegistrationCtl handles the registration of new users. It validates
+ * registration data, populates the UserBean, registers the user, and forwards
+ * the request to the registration view.
  *
  * @author Abhay Malve
  * @version 1.0
@@ -41,11 +41,20 @@ public class UserRegistrationCtl extends BaseCtl<UserBean, UserModel> {
 		if (DataValidator.isNull(request.getParameter("firstName"))) {
 			request.setAttribute("firstName", "firstName is required");
 			pass = false;
+		} else if (!DataValidator.isName(request.getParameter("firstName"))) {
+			request.setAttribute("firstName", "firstName must contain alphabets");
+            pass = false;
 		}
+		
+		
 		if (DataValidator.isNull(request.getParameter("lastName"))) {
 			request.setAttribute("lastName", "lastName is required");
 			pass = false;
+		} else if (!DataValidator.isName(request.getParameter("lastName"))) {
+			request.setAttribute("lastName", "lastName must contain alphabets");
+            pass = false;
 		}
+		
 		if (DataValidator.isNull(request.getParameter("login"))) {
 			request.setAttribute("login", "login is required");
 			pass = false;
@@ -56,7 +65,11 @@ public class UserRegistrationCtl extends BaseCtl<UserBean, UserModel> {
 		if (DataValidator.isNull(request.getParameter("password"))) {
 			request.setAttribute("password", "password is required");
 			pass = false;
+		} else if (!DataValidator.isPassword(request.getParameter("password"))) {
+			request.setAttribute("password", "password is invalid formate or invalid length");
+			pass = false;
 		}
+		
 		if (DataValidator.isNull(request.getParameter("confirmPassword"))) {
 			request.setAttribute("confirmPassword", "confirmPassword is required");
 			pass = false;
@@ -68,7 +81,11 @@ public class UserRegistrationCtl extends BaseCtl<UserBean, UserModel> {
 		if (DataValidator.isNull(request.getParameter("dob"))) {
 			request.setAttribute("dob", "dob is required");
 			pass = false;
+		} else if (!DataValidator.isAge(request.getParameter("dob"))) {
+			request.setAttribute("dob", "age should be greater than 18");
+            pass = false;
 		}
+		
 		if (!request.getParameter("password").equals(request.getParameter("confirmPassword"))
 				&& !"".equals(request.getParameter("confirmPassword"))) {
 			request.setAttribute("confirmPassword", "Confirm  Password  should not be matched.");
@@ -106,10 +123,10 @@ public class UserRegistrationCtl extends BaseCtl<UserBean, UserModel> {
 	/**
 	 * Handles POST requests for user registration.
 	 *
-	 * @param request HTTP servlet request
+	 * @param request  HTTP servlet request
 	 * @param response HTTP servlet response
 	 * @throws ServletException if a servlet-related error occurs
-	 * @throws IOException if an input or output error occurs
+	 * @throws IOException      if an input or output error occurs
 	 */
 	@Override
 	protected void doPost(HttpServletRequest request, HttpServletResponse response)

@@ -369,13 +369,24 @@
 									class="bi bi-list-ul me-2"></i> Event List
 
 							</a></li>
+							
+							<li><a class="dropdown-item"
+								href="<%=ORSView.SMART_PARKING_CTL%>"> <i
+									class="bi bi-plus-circle me-2"></i> Add Parking
+
+							</a></li>
+
+							<li><a class="dropdown-item"
+								href="<%=ORSView.SMART_PARKING_LIST_CTL%>"> <i
+									class="bi bi-list-ul me-2"></i> Parking List
+
+							</a></li>
+
 
 						</ul></li>
 
 
-
-
-
+               		
 
 					<!-- ================= TIMETABLE ================= -->
 

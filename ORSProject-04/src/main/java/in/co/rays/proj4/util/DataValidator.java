@@ -134,6 +134,18 @@ public class DataValidator {
 			return false;
 		}
 	}
+	
+	public static boolean isMarksValue(String val) {
+
+		int marks = DataUtility.getInt(val);
+
+		if (marks > 0 && marks <= 100) {
+			return true;
+		} else {
+			return false;
+		}
+		
+	}
 
 	/**
 	 * Checks if value is valid Phone No.
@@ -212,6 +224,64 @@ public class DataValidator {
 		} else {
 			return false;
 		}
+	}
+	
+	public static boolean isVehicleNumber(String val) {
+
+	    String vehiclereg = "^[A-Z]{2}[0-9]{2}[A-Z]{1,2}[0-9]{4}$";
+
+	    if (isNotNull(val)) {
+	        try {
+	            return val.toUpperCase().matches(vehiclereg);
+	        } catch (NumberFormatException e) {
+	            return false;
+	        }
+	    } else {
+	        return false;
+	    }
+	}
+	
+	public static boolean isVehicleType(String val) {
+
+	    String typereg = "^(Car|Bike|Truck|Bus|Scooter)$";
+
+	    if (isNotNull(val)) {
+	        try {
+	            return val.matches(typereg);
+	        } catch (NumberFormatException e) {
+	            return false;
+	        }
+	    } else {
+	        return false;
+	    }
+	}
+	
+	public static boolean isEntryTime(String val) {
+
+	    String timereg = "^([01][0-9]|2[0-3]):[0-5][0-9]$";
+
+	    if (isNotNull(val)) {
+	        try {
+	            return val.matches(timereg);
+	        } catch (NumberFormatException e) {
+	            return false;
+	        }
+	    } else {
+	        return false;
+	    }
+	}
+	
+	public static boolean isOccupied(String val) {
+
+	    if (isNotNull(val)) {
+	        try {
+	            return val.equalsIgnoreCase("true") || val.equalsIgnoreCase("false");
+	        } catch (NumberFormatException e) {
+	            return false;
+	        }
+	    } else {
+	        return false;
+	    }
 	}
 
 	public static void main(String[] args) {

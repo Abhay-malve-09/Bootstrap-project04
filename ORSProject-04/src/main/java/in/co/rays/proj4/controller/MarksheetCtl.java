@@ -20,6 +20,8 @@ public class MarksheetCtl extends BaseCtl<MarksheetBean, MarksheetModel> {
 		request.setAttribute("studentList", studentList);
 		super.preload(request);
 	}
+	
+	
 	@Override
 	protected boolean validate(HttpServletRequest request) {
 		boolean pass= true;
@@ -36,21 +38,78 @@ public class MarksheetCtl extends BaseCtl<MarksheetBean, MarksheetModel> {
 		if (DataValidator.isNull(request.getParameter("physics"))) {
 		    request.setAttribute("physics", "physics marks is required");
 		    pass = false;
+		} else if (!DataValidator.isMarksValue(request.getParameter("physics"))) {
+			request.setAttribute("physics", "physics marks is invalid");
+			pass = false;
 		}
+		
 
 		if (DataValidator.isNull(request.getParameter("chemistry"))) {
 		    request.setAttribute("chemistry", "chemistry marks is required");
 		    pass = false;
+		}  else if (!DataValidator.isMarksValue(request.getParameter("chemistry"))) {
+			request.setAttribute("chemistry", "chemistry marks is invalid");
+			pass = false;
 		}
 
 		if (DataValidator.isNull(request.getParameter("maths"))) {
 		    request.setAttribute("maths", "Maths marks is required");
 		    pass = false;
+		}  else if (!DataValidator.isMarksValue(request.getParameter("maths"))) {
+			request.setAttribute("maths", "maths marks is invalid");
+			pass = false;
 		}
 
 		return pass;
 	}
 
+//	@Override
+//	protected boolean validate(HttpServletRequest request) {
+//
+//		boolean pass = true;
+//
+//		if (DataValidator.isNull(request.getParameter("rollNo"))) {
+//			request.setAttribute("rollNo", "Roll No is required");
+//			pass = false;
+//		}
+//
+//		// Physics validation
+//		String physics = request.getParameter("physics");
+//
+//		if (!DataValidator.isInteger(physics)) {
+//			request.setAttribute("physics", "Enter valid Physics marks");
+//			pass = false;
+//		} else if (Integer.parseInt(physics) < 0 || Integer.parseInt(physics) > 100) {
+//			request.setAttribute("physics", "Physics marks must be between 0 and 100");
+//			pass = false;
+//		}
+//
+//		// Chemistry validation
+//		String chemistry = request.getParameter("chemistry");
+//
+//		if (!DataValidator.isInteger(chemistry)) {
+//			request.setAttribute("chemistry", "Enter valid Chemistry marks");
+//			pass = false;
+//		} else if (Integer.parseInt(chemistry) < 0 || Integer.parseInt(chemistry) > 100) {
+//			request.setAttribute("chemistry", "Chemistry marks must be between 0 and 100");
+//			pass = false;
+//		}
+//
+//		// Maths validation
+//		String maths = request.getParameter("maths");
+//
+//		if (!DataValidator.isInteger(maths)) {
+//			request.setAttribute("maths", "Enter valid Maths marks");
+//			pass = false;
+//		} else if (Integer.parseInt(maths) < 0 || Integer.parseInt(maths) > 100) {
+//			request.setAttribute("maths", "Maths marks must be between 0 and 100");
+//			pass = false;
+//		}
+//
+//		return pass;
+//	}
+
+	
 	@Override
 	protected MarksheetBean populateBean(HttpServletRequest request) {
 		MarksheetBean bean =new MarksheetBean();
